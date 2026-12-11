@@ -6,5 +6,6 @@ Enjoy!
 
 ## Hotspot Sequence Puzzle
 Click hotspots in a specific order
-![Screenshot](assets/scenes/Hotspot Sequence/screenshot.jpg "Title")
+![Screenshot](assets/scenes/Hotspot Sequence/screenshot.jpg)
+
 
