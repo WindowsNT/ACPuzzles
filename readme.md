@@ -8,6 +8,6 @@ Enjoy!
 Click hotspots in a specific order
 
 
-![Screenshot](assets/scenes/Hotspot%20Sequence/screenshot.jpg)
+![Screenshot](assets/Scenes/Hotspot%20Sequence/screenshot.jpg)
 
 
