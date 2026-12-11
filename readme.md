@@ -16,3 +16,10 @@ Create a Jigsaw puzzle from any sprite
 ![Screenshot](Assets/Scenes/Jigsaw/screenshot.jpg)
 
 
+## Lever
+Put N objects into their correct positions.
+
+![Screenshot](Assets/Scenes/Lever/screenshot.jpg)
+
+
+
