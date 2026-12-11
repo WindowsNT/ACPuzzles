@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 59609b046a94cf148a6ebb89453fe74f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 11896
+  packageName: Adventure Creator
+  packageVersion: 1.87.0
+  assetPath: Assets/AdventureCreator/Prefabs/EventSystemSpawner.prefab
+  uploadId: 1080128

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 0d6292d571f214b6aa7e37e763f5e787
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 11896
+  packageName: Adventure Creator
+  packageVersion: 1.87.0
+  assetPath: Assets/AdventureCreator/Scripts/StateMachines/Editor/StateMachineEditor.cs
+  uploadId: 1080128

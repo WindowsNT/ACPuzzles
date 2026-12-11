@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 50978e27572d84889be093b4f39628ea
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 11896
+  packageName: Adventure Creator
+  packageVersion: 1.87.0
+  assetPath: Assets/AdventureCreator/Scripts/Save system/RememberStateMachine.cs
+  uploadId: 1080128

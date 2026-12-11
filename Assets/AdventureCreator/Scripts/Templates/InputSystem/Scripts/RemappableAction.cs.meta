@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 3e72b988f7f65450b8a810ba82f0a87e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 11896
+  packageName: Adventure Creator
+  packageVersion: 1.87.0
+  assetPath: Assets/AdventureCreator/Scripts/Templates/InputSystem/Scripts/RemappableAction.cs
+  uploadId: 1080128

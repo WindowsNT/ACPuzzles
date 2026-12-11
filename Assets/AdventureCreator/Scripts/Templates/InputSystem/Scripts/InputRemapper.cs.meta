@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: e1c2149c6f93e46bebedd1d0ce76a195
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 11896
+  packageName: Adventure Creator
+  packageVersion: 1.87.0
+  assetPath: Assets/AdventureCreator/Scripts/Templates/InputSystem/Scripts/InputRemapper.cs
+  uploadId: 1080128

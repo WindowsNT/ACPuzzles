@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 881e28a19dd2a6247bb3850fb2b50305
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 11896
+  packageName: Adventure Creator
+  packageVersion: 1.87.0
+  assetPath: Assets/AdventureCreator/Scripts/Camera/URP_25D.cs
+  uploadId: 1080128

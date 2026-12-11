@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 6a397c5044ab74a618803cc6cfafde65
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 11896
+  packageName: Adventure Creator
+  packageVersion: 1.87.0
+  assetPath: Assets/AdventureCreator/Scripts/StateMachines/SetStateParameters.cs
+  uploadId: 1080128

@@ -1,0 +1,10 @@
+.component-icon-row {
+    justify-content: flex-end;
+}
+
+.component-icon {
+    width: 14px;
+    height: 14px;
+    margin-left: 3px;
+    margin-top: 3px;
+}
