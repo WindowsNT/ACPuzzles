@@ -29,6 +29,8 @@ Put N objects into their correct degrees.
 ## Rows/Columns of an image
 Click on rows/columns of an image to scroll them until the image is correct
 
-![Screenshot](Assets/Scenes/Scroll%20Puzzle/screenshot.jpg)
+https://github.com/user-attachments/assets/07c534bf-6356-4fd4-a420-70af8420e8b7
+
+
 
 
