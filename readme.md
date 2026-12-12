@@ -13,7 +13,7 @@ Click hotspots in a specific order
 ## Jigsaw
 Create a Jigsaw puzzle from any sprite
 
-![Screenshot](Assets/Scenes/Jigsaw/screenshot.jpg)
+<video src='Assets/Scenes/Jigsaw/video.mp4' width=180/>
 
 
 ## Lever
