@@ -13,7 +13,7 @@ Click hotspots in a specific order
 ## Jigsaw
 Create a Jigsaw puzzle from any sprite
 
-![Screenshot](Assets/Scenes/Jigsaw/screenshot.jpg)
+https://github.com/user-attachments/assets/0f9f1aa4-be5b-4a22-a5d0-38aaaea0b337
 
 
 ## Lever
