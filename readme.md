@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/0f9f1aa4-be5b-4a22-a5d0-38aaaea0b337
 ## Lever
 Put N objects into their correct positions.
 
-![Screenshot](Assets/Scenes/Lever/screenshot.jpg)
+https://github.com/user-attachments/assets/48de8c4e-2e7b-4679-a5b8-7591e499e3da
 
 ## Rotating
 Put N objects into their correct degrees.
