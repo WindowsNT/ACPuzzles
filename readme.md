@@ -21,5 +21,9 @@ Put N objects into their correct positions.
 
 ![Screenshot](Assets/Scenes/Lever/screenshot.jpg)
 
+## Rotating
+Put N objects into their correct degrees.
+
+![Screenshot](Assets/Scenes/Rotating%20Items/screenshot.jpg)
 
 
