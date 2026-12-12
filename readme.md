@@ -7,7 +7,7 @@ Enjoy!
 ## Hotspot Sequence Puzzle
 Click hotspots in a specific order
 
-![Screenshot](Assets/Scenes/Hotspot%20Sequence/screenshot.jpg)
+https://github.com/user-attachments/assets/b92aa1de-d4b9-4cd4-967e-4927c48f48da
 
 
 ## Jigsaw
