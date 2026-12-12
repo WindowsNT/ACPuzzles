@@ -24,7 +24,7 @@ Put N objects into their correct positions.
 ## Rotating
 Put N objects into their correct degrees.
 
-![Screenshot](Assets/Scenes/Rotating%20Items/screenshot.jpg)
+https://github.com/user-attachments/assets/0e1f13e3-8e4e-483c-b57e-67d2ee5981eb
 
 ## Rows/Columns of an image
 Click on rows/columns of an image to scroll them until the image is correct
