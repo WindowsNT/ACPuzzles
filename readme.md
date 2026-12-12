@@ -26,4 +26,9 @@ Put N objects into their correct degrees.
 
 ![Screenshot](Assets/Scenes/Rotating%20Items/screenshot.jpg)
 
+## Rows/Columns of an image
+Click on rows/columns of an image to scroll them until the image is correct
+
+![Screenshot](Assets/Scenes/Scroll%20Puzzle/screenshot.jpg)
+
 
