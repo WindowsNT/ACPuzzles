@@ -1006,8 +1006,8 @@ MonoBehaviour:
   - {fileID: 2800000, guid: 2dec76e886485c54185c9b20bd830e2c, type: 3}
   - {fileID: 2800000, guid: dd5b2820405562d428480d54006bdb39, type: 3}
   - {fileID: 2800000, guid: 9eff970de2c19f44daa0bfa9865e9750, type: 3}
-  winningCombo: 00000000010000000200000002000000i
-  WinningVariableID: 0
+  winningCombo: 00000000000000000000000000000000i
+  WinningVariableID: 3
   use3D: 1
   colliderDepth: 0.1
   clickRaycastMask:

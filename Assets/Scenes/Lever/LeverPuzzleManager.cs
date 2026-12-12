@@ -254,6 +254,24 @@ public class LeverPuzzleManager : MonoBehaviour
                         winningCombo.Add(digit - 1);
                     }
                 }
+                else
+                {
+                    // Try also string like 0,1,2,3 comma separated
+                    string var2 = AC.GlobalVariables.GetStringValue(WinningVariableID);
+                    if (var2 != null)
+                    {
+                        // Process the string value
+                        winningCombo.Clear();
+                        string[] values = var2.Split(',');
+                        foreach (string value in values)
+                        {
+                            if (int.TryParse(value.Trim(), out int digit))
+                            {
+                                winningCombo.Add(digit);
+                            }
+                        }
+                    }
+                }
             }
             One = false;
         }
