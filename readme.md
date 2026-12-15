@@ -32,5 +32,10 @@ Click on rows/columns of an image to scroll them until the image is correct
 https://github.com/user-attachments/assets/07c534bf-6356-4fd4-a420-70af8420e8b7
 
 
+## Swap hotspots
+Swap the hotspots to achieve a specific place
+
+https://github.com/user-attachments/assets/505bed48-1c12-43fb-8be4-20c0479c447f
+
 
 
