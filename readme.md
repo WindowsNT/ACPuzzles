@@ -38,4 +38,8 @@ Swap the hotspots to achieve a specific place
 https://github.com/user-attachments/assets/505bed48-1c12-43fb-8be4-20c0479c447f
 
 
+## Clock Manager
+Set the clock to correct time
+
+https://github.com/user-attachments/assets/8af89676-03d0-4242-9603-5b73bdb00962
 
